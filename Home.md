@@ -7,7 +7,7 @@ You can invoke some interesting functions with your mouse or keyboard:
 Function | Shortcut | Click
 -- | -- | --
 Change render mode between markdown and plain text | `mod + e` | note/xx 🔓
-Copy current URL and show QR code | `mod + l` | 🔗 share
+Copy current URL | `mod + l` | 🔗 share
 Save current note <br> (Of course, it will store every second if you don't press it) | `mod + s` | -
 Toggle History | `mod + k` | 📜 history
 Generate a new note with random URL | - | 💡 new
